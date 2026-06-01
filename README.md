@@ -55,30 +55,6 @@ job descriptions using ATS-style analysis.
 
 ---
 
-## 🖼️ Screenshots
-
-<div align="center">
-
-### Login Page
-
-<img src="screenshots/login.png" width="800">
-
-### Dashboard
-
-<img src="screenshots/dashboard.png" width="800">
-
-### Resume Builder
-
-<img src="screenshots/resume-builder.png" width="800">
-
-### Job Match Analyzer
-
-<img src="screenshots/job-match.png" width="800">
-
-</div>
-
----
-
 ## ⚙️ Tech Stack
 
 <div align="center">
