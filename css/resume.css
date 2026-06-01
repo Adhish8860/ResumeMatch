@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#e5e7eb;
+    padding:20px;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+.form-section{
+    width:35%;
+    background:#ffffff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    height:95vh;
+    overflow-y:auto;
+}
+
+.form-section h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-section h3{
+    margin-top:20px;
+    margin-bottom:10px;
+    color:#333;
+}
+
+.preview-section{
+    width:210mm;
+    min-height:297mm;
+    background:#ffffff;
+    margin:auto;
+    padding:20mm;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+    line-height:1.6;
+     box-sizing:border-box;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+textarea{
+    height:120px;
+    resize:vertical;
+}
+
+.resume-header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.resume-header h1{
+    font-size:48px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.linkedin{
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+.contact-info{
+    font-size:16px;
+    margin-bottom:10px;
+}
+
+.preview-section h2{
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+.preview-section p{
+    white-space:pre-line;
+    line-height:1.8;
+    font-size:16px;
+}
+
+.preview-section hr{
+    border:none;
+    border-top:1px solid #999;
+    margin:15px 0;
+}
+
+@media(max-width:1000px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .form-section,
+    .preview-section{
+        width:100%;
+    }
+
+    .preview-section{
+        min-height:auto;
+    }
+}
+.contact-info{
+    text-align:center;
+    font-size:14px;
+    margin-top:10px;
+    margin-bottom:10px;
+    word-wrap:break-word;
+}
